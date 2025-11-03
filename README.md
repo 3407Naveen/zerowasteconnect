@@ -1,289 +1,147 @@
-Overview
+# 🌍 Zero-Waste-Connect
 
-ZeroWaste Connect bridges the gap between food surplus and food scarcity. Every day, tons of edible food go to waste while millions go hungry. This platform enables donors to list surplus food in real time and lets nearby verified NGOs claim, coordinate pickup, and deliver to communities in need—safely and efficiently.
+### ♻️ Building a Sustainable Future Through Digital Connection
 
-Vision: A world where no good food goes to waste and every community has access to nutritious meals.
-Mission: Save food, serve people, and sustain the planet—using technology, trust, and transparency.
+**Zero-Waste-Connect** is an innovative web platform designed to bridge the gap between waste producers and recyclers or reusers — promoting a smarter, greener, and more sustainable waste management system.
 
-Key Features
+🌐 **Live Demo:** [celadon-cucurucho-baa6f0.netlify.app](https://celadon-cucurucho-baa6f0.netlify.app)  
+💻 **Repository:** [github.com/3407Naveen/Zero-Waste-Connect](https://github.com/3407Naveen/Zero-Waste-connect)
 
--Real-time Listings: Donors post surplus food with quantity, expiry, and location.
+---
 
--Geo-Matching: Notify nearby verified NGOs with distance, capacity, and timing filters.
+## 🧩 Overview
 
--Claim & Lock: First-come claim flow locks a listing to avoid duplication and confusion.
+Zero-Waste-Connect aims to reduce the waste that ends up in landfills by connecting individuals, businesses, and organizations that generate waste with people or entities who can reuse or recycle it.  
+It encourages collaboration, community participation, and eco-consciousness — all through a simple, interactive, and user-friendly web interface.
 
--In-App Chat: Donor ↔ NGO secure messaging to coordinate pickup and handover.
+---
 
--Impact Tracking: Auto-generate metrics (meals served, kg saved, CO₂e avoided).
+## 🚀 Features
 
--Food Safety Checks: Expiry validation, temperature/storage notes, and auto-ex-piry removal.
+- 🌱 **User Roles:** Separate dashboards for waste producers, recyclers, and admins  
+- 🔄 **Smart Listings:** Easily add, edit, and manage waste listings by category and type  
+- 📍 **Geo-Mapping:** Browse or post items based on your area or preferred location  
+- 💬 **Requests & Communication:** Directly connect with reusers or recyclers  
+- 📊 **Dashboard Analytics:** Track your contribution and waste diversion statistics  
+- 📢 **Notifications:** Receive updates on matches and requests  
+- 📱 **Responsive Design:** Works seamlessly on mobile, tablet, and desktop  
+- 🧭 **Sustainability Focus:** Encourages reuse first, recycling second, and disposal last  
 
--Badges & CSR: Donor leaderboards, social badges, and exportable CSR/ESG reports.
+---
 
--Role-Based Access: Admin (trust & safety), Donor, NGO accounts with verification flow.
+## 🛠️ Tech Stack
 
--Audit Trails: Immutable event history for compliance and dispute resolution.
+| Layer | Technology Used |
+|-------|------------------|
+| **Frontend** | React.js / HTML5 / CSS3 / JavaScript |
+| **Backend** | Node.js with Express.js |
+| **Database** | MongoDB (via Mongoose) |
+| **Deployment** | Netlify (Frontend) / Render or Vercel (Backend) |
+| **Other Tools** | Git, GitHub, REST APIs, Environment Variables |
 
--Localization: Multi-language & time-zone aware notifications.
+*(Replace the above details with exact stack if your project differs.)*
 
-How It Works
+---
 
-Donor adds a listing → name, quantity, categories, expiry, pickup location/time.
+## ⚙️ Getting Started
 
-System notifies NGOs → geo-match + capacity filters.
+### 🔧 Prerequisites
+Make sure you have the following installed:
+- Node.js (v14 or higher)  
+- npm or yarn  
+- MongoDB or any database connection  
+- API keys (if using maps, email, etc.)
 
-NGO claims the donation → listing is locked; handover window opens.
-
-Coordinate pickup → secure chat, OTP/QR handover confirmation.
-
-Track impact → mark delivered, collect proof (photos/notes), update analytics & badges.
-
-Auto clean-up → expired/unclaimed items are removed and logged.
-
-Screenshots
-
-Add screenshots/GIFs in /docs/screenshots/ and link them here.
-
-Donor Dashboard – Listings & Impact
-
-NGO App – Nearby Donations & Claim Flow
-
-Chat & Handover – OTP/QR confirmation
-
-Admin – Verification & Trust/Safety
-
-Tech Stack
-
-Adjust to match your repo. This is a sensible default.
-
-Frontend: React (Vite/Next.js), TypeScript, TailwindCSS
-
-Backend: Node.js + Express (or NestJS)
-
-Database: MongoDB (or PostgreSQL)
-
-Auth: JWT + Refresh tokens (or OAuth with Auth0/Clerk)
-
-Maps/Geo: Mapbox/Leaflet + geospatial queries
-
-Messages/Queue (optional): Redis / BullMQ for notifications & expiry jobs
-
-File Storage: S3-compatible (images/proofs)
-
-CI/CD: GitHub Actions
-
-Containerization: Docker & Docker Compose
-
-Zero-Waste-connect/
-├─ apps/
-│  ├─ web/                # React/Next.js client
-│  └─ api/                # Node/Express (or NestJS) server
-├─ packages/
-│  ├─ ui/                 # (optional) shared UI components
-│  └─ utils/              # shared utilities & types
-├─ docs/
-│  └─ screenshots/        # screenshots & GIFs for README
-├─ .github/
-│  └─ workflows/          # CI pipelines
-├─ docker/                # Dockerfiles & compose profiles
-├─ .env.example
-├─ docker-compose.yml
-├─ LICENSE
-└─ README.md
-
-
-
-Getting Started
-Prerequisites
-
-Node.js 18+ and npm/pnpm/yarn
-
-Docker (optional but recommended)
-
-MongoDB or PostgreSQL instance
-
-Mapbox (or similar) API key for maps/geocoding
-
-Quick Start (Docker)
-# 1) Copy envs
-cp .env.example .env
-
-# 2) Build & run
-docker compose up --build
-
-# 3) Open
-# Web:    http://localhost:3000
-# API:    http://localhost:4000
-
-Manual Start
-# API
-cd apps/api
-cp .env.example .env
+### 📥 Installation
+Clone this repository and install dependencies:
+```bash
+git clone https://github.com/3407Naveen/Zero-Waste-connect.git
+cd Zero-Waste-connect
 npm install
+
+🧾 Environment Setup
+
+Create a .env file in your project root and include:
+
+PORT=5000
+MONGO_URI=your_database_url
+JWT_SECRET=your_jwt_secret
+MAPS_API_KEY=your_maps_api_key
+SENDGRID_KEY=your_sendgrid_key
+
+
+💡 Development Mode
+
+Run the application locally:
+
 npm run dev
 
-# Web
-cd ../web
-cp .env.example .env
-npm install
-npm run dev
 
-Environment Variables
+Then open http://localhost:3000
+ to view the app in your browser.
 
-Create .env files in apps/api and apps/web (or monorepo root if unified).
+🏗️ Build for Production
 
-Common
+To create a production build:
 
-NODE_ENV=development
-JWT_SECRET=change_me
-CLIENT_URL=http://localhost:3000
-API_URL=http://localhost:4000
+npm run build
 
 
-Database
+Deploy the generated build/ folder to your hosting platform (e.g., Netlify or Vercel).
 
-MONGODB_URI=mongodb://localhost:27017/zerowaste
-# or
-POSTGRES_URL=postgres://user:pass@localhost:5432/zerowaste
+🧭 Usage Guide
 
+Sign Up / Login – Create your account as a waste producer or recycler.
 
-Maps/Geo
+Post a Listing – Add waste items with description, category, and quantity.
 
-MAPBOX_TOKEN=your_mapbox_token
+Discover Listings – Browse available items from others in your area.
 
+Request / Match – Contact the producer to reuse or recycle listed items.
 
-Storage (S3)
+Track Progress – Use your dashboard to view your environmental impact.
 
-S3_ENDPOINT=...
-S3_BUCKET=...
-S3_ACCESS_KEY=...
-S3_SECRET_KEY=...
+🤝 Contribution Guidelines
 
+We welcome all contributions to make Zero-Waste-Connect better!
 
-Mail/Notifications (optional)
+Fork this repo
 
-SMTP_HOST=...
-SMTP_USER=...
-SMTP_PASS=...
+Create your feature branch
 
-Running Tests
-# API tests
-cd apps/api
-npm run test
+git checkout -b feature/your-feature-name
 
-# Web tests
-cd ../web
-npm run test
 
+Commit your changes
 
-Consider adding:
+git commit -m "Added new feature"
 
-Unit tests: Jest / Vitest
 
-E2E: Playwright / Cypress
+Push to your branch
 
-API Contract: OpenAPI + Dredd
+git push origin feature/your-feature-name
 
-API (Example)
 
-Replace with your actual endpoints or OpenAPI spec.
+Submit a Pull Request
 
-Auth
+Please ensure your code is clean, readable, and follows standard practices.
 
-POST /auth/register – Create Donor/NGO account
+🪪 License
 
-POST /auth/login – Obtain access/refresh tokens
+This project is licensed under the MIT License — you’re free to use, modify, and distribute it.
 
-Donations
+📬 Contact
 
-POST /donations – Create listing { qty, category, expiry, location }
+👨‍💻 Developer: Naveen S
+🎓 Department of Artificial Intelligence
+📧 Email: [your.email@example.com
+]
+🔗 GitHub: github.com/3407Naveen
 
-GET /donations?near=lat,lng&radius=5km – Nearby open listings
+🌍 Live Site: celadon-cucurucho-baa6f0.netlify.app
 
-POST /donations/:id/claim – NGO claims and locks listing
+💚 “Small actions can create massive change — let’s turn waste into worth!”
 
-POST /donations/:id/handover – OTP/QR confirmation + proof upload
+---
 
-POST /donations/:id/complete – Mark delivered; impact logged
-
-Messaging
-
-GET /chats/:donationId – Thread
-
-POST /chats/:donationId/messages – Send message
-
-Admin
-
-GET /verification/pending – Review NGO/Donor docs
-
-POST /verification/:id/approve|reject
-
-Security & Food Safety
-
-Verification: KYC/KYB for NGOs/Donors; document review by Admins.
-
-Safety Fields: expiry date/time, storage notes, allergen flags, temperature logs.
-
-Auto-Expiry: queues auto-remove expired listings to prevent unsafe claims.
-
-Audit Logs: immutable event history for compliance.
-
-Privacy: PII minimization, encrypted tokens, least-privilege access.
-
-Analytics & Impact
-
-KPIs: meals served, kg diverted from landfill, CO₂e avoided, on-time pickups.
-
-Dashboards: donor/NGO views and admin rollups.
-
-CSR Exports: shareable reports and social badges for partners.
-
-Gamification: badges for milestones (e.g., 100 meals served, Zero Waste Hero).
-
-Roadmap
-
-Mobile apps (iOS/Android) with offline claims
-
-Multi-hub logistics & route optimization
-
-Multi-city expansion with regional admins
-
-AI-assisted demand forecasting & pickup batching
-
-Open APIs for corporate partners & POS integration
-
-Contributing
-
-We love contributions!
-
-Fork the repo & create a feature branch.
-
-Write clean code with tests and meaningful commits.
-
-Open a PR describing what and why; link issues if applicable.
-
-See CONTRIBUTING.md
- (create if missing) and our Code of Conduct.
-
-Community & Support
-
-Open an Issue for bugs/requests.
-
-Start a Discussion for ideas and help.
-
-For partnerships/CSR: contact@zerowasteconnect.example
- (replace with real).
-
-License
-
-MIT – see LICENSE
-.
-
-Acknowledgements
-
-Donors, NGOs, and community volunteers who make redistribution possible.
-
-Open-source libraries and contributors.
-
-The CodeRockers team.
+Would you like me to **add badges** (like build status, Netlify deploy, license, etc.) and **preview images
